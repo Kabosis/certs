@@ -130,9 +130,9 @@ async function check(id){
   try{
     const reg=await (await fetch('registry.json',{cache:'no-store'})).json();
     const r=reg[await sha(id)];
-    if(!r){out.innerHTML='<p class="status bad">Not found</p><p>This ID is not in our records. The certificate may be fake.</p>';return}
+    if(!r){out.innerHTML='<p class="status bad">Not Found</p><p>This ID is not in our records. The certificate may be fake.</p>';return}
     const ok=r.status==='valid';
-    out.innerHTML=`<p class="status ${ok?'ok':'bad'}">${ok?'Valid certificate':'Certificate revoked'}</p><dl>
+    out.innerHTML=`<p class="status ${ok?'ok':'bad'}">${ok?'Valid Certificate':'Certificate revoked'}</p><dl>
     <div class="row"><dt>Holder</dt><dd>${esc(r.name)}</dd></div>
     <div class="row"><dt>Programme</dt><dd>${esc(r.course)}</dd></div>
     <div class="row"><dt>Issued</dt><dd>${esc(r.date)}</dd></div>
