@@ -52,5 +52,17 @@
   "course": "AMR",
   "date": "2026-11-30",
   "status": "valid"
+ },
+ "f1ec74feea2fdcff44c8777ef68b399b2b3d504a8441b945cffbc8bed261f364": {
+  "name": "Dr BEREKET WATALA WAJE",
+  "course": "AMR",
+  "date": "2026-11-30",
+  "status": "valid"
+ },
+ "9f870f52ec8adbc01e1b4084d577e7dc2369791ce0e379e17acaf0fe05055718": {
+  "name": "Dr. Dawit Woldetensai Woldegiorgis",
+  "course": "AMR",
+  "date": "2026-11-30",
+  "status": "valid"
  }
 }
